@@ -1,0 +1,29 @@
+/* Detail pages: layout lives inline (from the design); this file adds base + mobile fixes */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f4f3ef}
+a{color:#1d1d1b;text-decoration:none}
+a:hover{color:#2f5bea}
+a[style*="background: #1d1d1b"]:hover,a[style*="background: #2f5bea"]:hover{color:#fff;opacity:.9}
+a:focus-visible{outline:2px solid #2f5bea;outline-offset:3px;border-radius:8px}
+img,video{max-width:100%}
+video{background:#e9e7e1}
+
+@media (max-width:760px){
+  main{padding:24px 18px 0 !important}
+  .r-h1{font-size:38px !important}
+  header p{font-size:17px !important}
+  h2{font-size:24px !important}
+  article p{font-size:16px !important}
+  blockquote{font-size:19px !important;padding:20px 22px !important}
+  figure{margin-bottom:40px !important}
+  /* internship photo: stats drop below the picture */
+  .r-photo{background:#1d1d1b}
+  .r-photo img{aspect-ratio:4/3 !important}
+  .r-photo > div[aria-hidden]{display:none}
+  .r-stats{position:static !important;grid-template-columns:1fr !important;gap:16px !important;padding:20px !important}
+  .r-stats p[style*="nowrap"]{white-space:normal !important}
+  .r-stats p[style*="font-size: 40px"]{font-size:32px !important}
+  .r-3{grid-template-columns:1fr !important}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important}}

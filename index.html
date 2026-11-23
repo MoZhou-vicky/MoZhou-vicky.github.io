@@ -1,473 +1,99 @@
-<!-- Generated with Claude -->
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Business Analytics Portfolio</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mo Zhou · AI agents for real business workflows</title>
+<meta name="description" content="Mo Zhou, McGill MMA student building AI agents for real business workflows: factory quoting, ER monitoring, retail returns and rail disruption.">
+<meta property="og:title" content="Mo Zhou · Portfolio">
+<meta property="og:description" content="Building AI agents for real business workflows.">
+<meta property="og:image" content="assets/factory-poster.png">
+<link rel="icon" href="assets/mo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="brand">mo zhou</a>
+    <div class="links">
+      <a class="pill" href="https://www.linkedin.com/in/mo-zhou-9a14a9421/">LinkedIn</a>
+      <a class="pill" href="https://github.com/MoZhou-vicky">GitHub</a>
+      <a class="pill" href="Mo_Zhou-CV.pdf">Resume</a>
+      <a class="pill dark" href="mailto:mo.zhou2@mail.mcgill.ca">Email me</a>
+    </div>
+  </nav>
 
-    <style>
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #1f2937;
-    background: #f4f7fb;
-    line-height: 1.6;
-  }
-
-  .container {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 50px 24px;
-  }
-
-  /* =========================
-     HEADER
-     ========================= */
-
-  header {
-    text-align: center;
-    margin-bottom: 38px;
-  }
-
-  .photo {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid white;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-    margin-bottom: 20px;
-  }
-
-  header h1 {
-    font-size: 38px;
-    color: #172554;
-    margin-bottom: 8px;
-  }
-
-  header p {
-    font-size: 17px;
-    color: #64748b;
-    margin-bottom: 18px;
-  }
-
-  .tag {
-    display: inline-block;
-    padding: 7px 15px;
-    background: #e0e7ff;
-    color: #3730a3;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: 600;
-  }
-
-  /* =========================
-     SOCIAL LINKS
-     ========================= */
-
-  .social-links {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-top: 18px;
-  }
-
-  .social-links a {
-    text-decoration: none;
-    padding: 9px 17px;
-    border-radius: 8px;
-    background: white;
-    color: #1e3a8a;
-    border: 1px solid #dbe3f0;
-    font-size: 14px;
-    font-weight: 600;
-    transition: all 0.25s ease;
-  }
-
-  .social-links a:hover {
-    background: #1e3a8a;
-    color: white;
-    transform: translateY(-2px);
-  }
-
-  /* =========================
-     TABS
-     ========================= */
-
-  .tabs {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 25px;
-  }
-
-  .tab-button {
-    padding: 11px 25px;
-    border: none;
-    background: transparent;
-    color: #64748b;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: 600;
-    border-radius: 8px;
-    transition: all 0.25s ease;
-  }
-
-  .tab-button:hover {
-    background: #e8eef8;
-    color: #1e3a8a;
-  }
-
-  .tab-button.active {
-    background: #1e3a8a;
-    color: white;
-    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
-  }
-
-  /* =========================
-     TAB CONTENT
-     ========================= */
-
-  .tab-content {
-    display: none;
-  }
-
-  .tab-content.active {
-    display: block;
-    animation: fadeIn 0.35s ease;
-  }
-
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-      transform: translateY(8px);
-    }
-
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  /* =========================
-     ABOUT PANEL
-     ========================= */
-
-  .panel {
-    background: white;
-    border-radius: 16px;
-    padding: 35px;
-    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
-    border: 1px solid #e5e7eb;
-  }
-
-  .panel h2 {
-    color: #172554;
-    margin-bottom: 15px;
-    font-size: 24px;
-  }
-
-  .panel p {
-    font-size: 16px;
-    color: #475569;
-  }
-
-  /* =========================
-     SKILLS
-     ========================= */
-
-  .skills {
-    margin-top: 25px;
-  }
-
-  .skills h3 {
-    color: #172554;
-    margin-bottom: 12px;
-    font-size: 18px;
-  }
-
-  .skill-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .skill {
-    padding: 7px 12px;
-    background: #f1f5f9;
-    border-radius: 7px;
-    color: #334155;
-    font-size: 13px;
-    font-weight: 600;
-  }
-
-  /* =========================
-     PROJECTS
-     ========================= */
-
-  .section-title {
-    text-align: center;
-    margin-bottom: 20px;
-  }
-
-  .section-title h2 {
-    color: #172554;
-    font-size: 25px;
-    margin-bottom: 5px;
-  }
-
-  .section-title p {
-    color: #64748b;
-    font-size: 14px;
-  }
-
-  .cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    margin-top: 10px;
-  }
-
-  .card {
-    background: #ffffff;
-    border: 1px solid #e5eaf3;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 8px 24px rgba(30, 55, 90, 0.08);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-  }
-
-  .card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 14px 32px rgba(30, 55, 90, 0.14);
-  }
-
-  .card-photo {
-  width: 100%;
-  height: 180px;
-  overflow: hidden;
-  background: #eef3fb;
-}
-
-.card-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.35s ease;
-}
-
-.card:hover .card-photo img {
-  transform: scale(1.04);
-}
-
-  .card-text {
-  padding: 20px 20px 22px;
-}
-
-.card-text h3 {
-  font-size: 18px;
-  line-height: 1.3;
-  color: #172b5c;
-  margin-bottom: 9px;
-}
-
-.card-text p {
-  font-size: 14px;
-  line-height: 1.65;
-  color: #60708f;
-  margin-bottom: 14px;
-}
-
-  /* ---------- PROJECT TAGS ---------- */
-
-.project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.project-tag {
-  display: inline-block;
-  padding: 5px 9px;
-  border-radius: 6px;
-  background: #f0f5ff;
-  color: #2458d6;
-  font-size: 12px;
-  font-weight: 600;
-}
-
- /* ---------- MOBILE ---------- */
-
-@media (max-width: 800px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
-
-  .card-photo {
-    height: 200px;
-  }
-}
-</style>
-  </head>
-
-  <body>
-    <div class="container">
-      <!-- ============================================================
-         HEADER: photo, name, experiences
-         ============================================================ -->
-      <header>
-  <img src="myphoto.jpg" class="photo" alt="Mo Zhou">
-
-  <h1>Mo Zhou</h1>
-
-  <p>
-    Master of Management in Analytics · Business Analytics · SQL · Python · Tableau
-  </p>
-
-  <span class="tag">Business Analytics · Data-Driven Problem Solving</span>
-
-  <div class="social-links">
-    <a href="https://www.linkedin.com/in/mo-zhou-9a14a9421" target="_blank">LinkedIn</a>
-    <a href="https://github.com/MoZhou-vicky" target="_blank">GitHub</a>
-  </div>
-</header>
-
-      <!-- ============================================================
-         TABS
-         ============================================================ -->
-      <div class="tabs">
-        <button class="tab-button active" onclick="showTab('about')">
-          About Me
-        </button>
-        <button class="tab-button" onclick="showTab('projects')">
-          Projects
-        </button>
+  <section id="top" class="hero" aria-label="Intro">
+    <div class="intro">
+      <h1>Building AI agents for real business workflows</h1>
+      <p class="lede">I’m Mo, an MMA student at McGill with a business background. I find the step in a workflow that only a person’s judgment can do today, and build AI that drafts it so people can decide faster.</p>
+    </div>
+    <aside class="now" aria-label="About me right now">
+      <div class="me">
+        <img src="assets/mo.jpg" alt="Portrait of Mo Zhou">
+        <div><p class="name">Mo Zhou</p><p class="sub">McGill MMA ’27 | GPA 4.0<br>CUC E-commerce</p></div>
       </div>
+      <p class="label">Right now</p>
+      <p class="item"><b>Product manager</b> on our MMA capstone with Ampliwork, an LLM agent for rail disruption</p>
+      <p class="item"><b>Building</b> a quote agent for an aerospace machining shop</p>
+      <p class="item"><b>Looking for</b> AI Engineer roles · Toronto · 2027</p>
+    </aside>
+  </section>
 
-      <!-- ---------- TAB 1: ABOUT ME ---------- -->
-      <div id="about" class="tab-content active">
-  <div class="panel">
-
-    <h2>About Me</h2>
-
-    <p>
-      I'm a Master of Management in Analytics student at McGill University
-      with a passion for transforming data into actionable business insights.
-      My background spans data analytics, international business strategy,
-      and digital marketing, giving me a unique perspective on solving
-      business challenges through both analytical thinking and practical execution.
-      Whether I'm building dashboards, analyzing user behavior,
-      or collaborating with cross-functional teams, I'm driven by one goal:
-      using data to create measurable business impact.
-    </p>
-
-    <div class="skills">
-      <h3>Skills & Tools</h3>
-
-      <div class="skill-list">
-        <span class="skill">Python</span>
-        <span class="skill">SQL</span>
-        <span class="skill">Tableau</span>
-        <span class="skill">Data Analysis</span>
-        <span class="skill">Business Analytics</span>
-        <span class="skill">Data Visualization</span>
-      </div>
+  <section class="section" aria-labelledby="pg">
+    <h2 id="pg">Selected work</h2>
+    <div class="work">
+      <a class="card" href="factory.html" data-video-card>
+        <div class="media"><video muted loop playsinline preload="none" poster="assets/factory-poster.png" aria-label="Animation: a part drawing turns into a priced quote"><source src="assets/factory.mp4" type="video/mp4"></video><span class="play">▶ Hover to play</span></div>
+        <div class="body"><p class="meta">Manufacturing · independent · in progress</p><h3>Factory Quote Agent</h3><p class="desc">Reads a machining drawing and drafts the quote; the owner approves.</p></div>
+      </a>
+      <a class="card" href="waitwatch.html" data-video-card>
+        <div class="media"><video muted loop playsinline preload="none" poster="assets/waitwatch-poster.png" aria-label="Demo: one patient's journey through the emergency department"><source src="assets/waitwatch.mp4" type="video/mp4"></video><span class="play">▶ Hover to play</span></div>
+        <div class="body"><p class="meta">Healthcare · Scope-AI-Thon 2026 · data &amp; AI</p><h3>WaitWatch</h3><p class="desc">Catches patients getting worse in the ER waiting room, before a collapse.</p></div>
+      </a>
+      <a class="card" href="returns.html" data-video-card>
+        <div class="media"><video muted loop playsinline preload="none" poster="assets/returns-poster.png" aria-label="Animation: a return becomes an exchange, then a graded item is routed to its best sale"><source src="assets/returns.mp4" type="video/mp4"></video><span class="play">▶ Hover to play</span></div>
+        <div class="body"><p class="meta">Retail · ALDO × BSRM Gen AI Hackathon 2026</p><h3>Return Recovery Agent</h3><p class="desc">Turns returns into exchanges and routes the rest to their best next sale.</p></div>
+      </a>
+      <a class="card" href="capstone.html" data-video-card>
+        <div class="media"><video muted loop playsinline preload="none" poster="assets/capstone-poster.png" aria-label="Animation: a train fails and the co-pilot helps the controller approve a recovery plan"><source src="assets/capstone.mp4" type="video/mp4"></video><span class="play">▶ Hover to play</span></div>
+        <div class="body"><p class="meta">Rail · MMA capstone with Ampliwork · ongoing</p><h3>Rail Disruption Co-Pilot</h3><p class="desc">An AI co-pilot that helps controllers decide fast when trains are cancelled.</p></div>
+      </a>
     </div>
+  </section>
 
-  </div>
-</div>
-
-      <!-- ---------- TAB 2: PROJECTS ---------- -->
-      <div class="card">
-  <div class="card-photo">
-    <img src="project1.jpg" alt="National Business Challenge">
-</div>
-
-  <div class="card-text">
-    <h3>National Business Challenge</h3>
-
-    <p>
-      Conducted user research, market analysis, and product positioning
-      to develop data-informed business recommendations.
-    </p>
-
-    <div class="project-tags">
-      <span class="project-tag">User Research</span>
-      <span class="project-tag">Market Analysis</span>
-      <span class="project-tag">Strategy</span>
+  <section class="section" aria-labelledby="eg">
+    <h2 id="eg">Before AI: four internships in Beijing</h2>
+    <div class="interns">
+      <a class="icard" href="yuanfudao.html"><img src="assets/yuanfudao.jpg" alt="Zebra Encyclopedia mascots in the Yuanfudao office"><div class="body"><p class="t">Yuanfudao</p><p class="m">Growth Analytics · 2025–26</p><p class="d">~50% average weekly growth in first-purchase revenue</p></div></a>
+      <a class="icard" href="bayer.html"><img src="assets/bayer.jpg" alt="My Bayer Communications staff badge"><div class="body"><p class="t">Bayer Crop Science</p><p class="m">Marketing &amp; Communication · 2025</p><p class="d">Designed the logo for the Crop Science brand refresh</p></div></a>
+      <a class="icard" href="easy-entertainment.html"><img src="assets/easy.jpg" alt="Easy Entertainment logo"><div class="body"><p class="t">Easy Entertainment</p><p class="m">Business Operations · 2024</p><p class="d">Prepared a livestream that sold ¥60M+ in one night</p></div></a>
+      <a class="icard" href="btime.html"><img src="assets/btime.jpg" alt="Beijing Radio and Television Station meeting room"><div class="body"><p class="t">BTime</p><p class="m">E-commerce Operations · 2023</p><p class="d">30K+ monthly follower growth per account</p></div></a>
     </div>
-  </div>
-</div>
+  </section>
 
-          <!-- CARD 2 -->
-          <div class="card">
-  <div class="card-photo">
-    <img src="project2.jpg" alt="Adaptive Virtual Project">
-</div>
-
-  <div class="card-text">
-    <h3>Adaptive Virtual Project</h3>
-
-    <p>
-      Conducted independent literature research on virtual try-on
-      technology and its potential applications.
-    </p>
-
-    <div class="project-tags">
-      <span class="project-tag">User Research</span>
-      <span class="project-tag">Market Analysis</span>
-      <span class="project-tag">Strategy</span>
+  <section class="about" aria-labelledby="ab">
+    <div class="panel story">
+      <h2 id="ab">About</h2>
+      <p>I studied cross-border e-commerce in Beijing and spent four internships related to analyzing ad data, negotiating with partners, leading marketing campaign, learning an industry from zero. What I kept noticing that the slowest step was always one that lived in someone’s head.</p>
+      <p>That is why I came to McGill’s MMA and why I build AI agents. I start from how the work is done today, let AI handle what needs judgment, keep the math in code, and leave the decision with people. Outside of work, I'm interested in dancing, photography and music!</p>
     </div>
-  </div>
-</div>
-
-          <!-- CARD 3 -->
-          <div class="card">
-  <div class="card-photo">
-    <img src="project3.jpg" alt="National College Student Challenge">
-</div>
-
-  <div class="card-text">
-    <h3>National College Student Challenge</h3>
-
-    <p>
-      Built a multi-faceted Python visualization framework
-      to explore and communicate data insights.
-    </p>
-
-    <div class="project-tags">
-      <span class="project-tag">User Research</span>
-      <span class="project-tag">Market Analysis</span>
-      <span class="project-tag">Strategy</span>
+    <div class="panel facts">
+      <div><p class="label">Tools</p><div class="chips"><span>Python</span><span>SQL</span><span>R</span><span>Claude / GPT</span><span>AWS</span><span>Tableau</span><span>Power BI</span><span>Excel</span></div></div>
+      <div><p class="label">Methods</p><p class="txt">RAG · agent tool use · A/B testing · time-series forecasting · NLP · regression · decision trees</p></div>
+      <div><p class="label">Awards</p><p class="txt">National 2nd Prize, Business Elite Challenge, cross-border e-commerce track (team leader)<br>1st Prize, National College Students’ Talk Show Competition</p></div>
+      <p class="muted" style="font-size:14px">English and Chinese, both fluent</p>
     </div>
-  </div>
-</div>
+  </section>
 
-    <!-- ============================================================
-       SIMPLE TAB SWITCHING SCRIPT
-       ============================================================ -->
-    <script>
-      function showTab(id) {
-        // hide all tab contents
-        document.querySelectorAll(".tab-content").forEach(function (el) {
-          el.classList.remove("active");
-        });
-        // remove active state from all buttons
-        document.querySelectorAll(".tab-button").forEach(function (btn) {
-          btn.classList.remove("active");
-        });
-        // show the selected tab + highlight the clicked button
-        document.getElementById(id).classList.add("active");
-        event.target.classList.add("active");
-      }
-    </script>
-  </body>
+  <section class="edu" aria-label="Education">
+    <p><b>McGill University</b> · Master of Management in Analytics · 2026–2027 · GPA 4.0/4.0</p>
+    <p><b>Communication University of China</b> · Bachelor of Management, Cross-border E-commerce · 2022–2026 · GPA 3.82/4.0</p>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+</body>
 </html>
