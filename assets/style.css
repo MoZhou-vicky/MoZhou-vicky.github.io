@@ -161,3 +161,18 @@ blockquote.quote{margin:0;background:#fff;border-radius:20px;padding:24px 28px;f
   .card,.icard{transition:none}
 }
 @media (hover:none){.card .play{display:none}}
+/* industry band on project cards */
+.card .ind{padding:16px 22px;background:var(--c);color:#fff;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.01em}
+/* more projects */
+.more{margin-top:20px;background:#fff;border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.more p:not(.label){font-size:16px;line-height:1.6;color:#55534d;max-width:900px}
+.more a{color:#1d1d1b;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c9c7c0}
+.more a:hover{color:#2f5bea}
+.more a.gh{white-space:nowrap}
+/* hero card without the "Right now" list */
+.now{justify-content:center}
+@media (max-width:760px){.card .ind{font-size:20px;padding:14px 18px}}
+.now{align-items:center;text-align:center;flex:0 1 300px}
+.now .me{flex-direction:column;gap:14px;padding:0}
+.now .me img{width:150px;height:150px}
+.now .sub{font-size:15px;line-height:1.5}
