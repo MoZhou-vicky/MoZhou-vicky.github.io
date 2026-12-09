@@ -176,3 +176,7 @@ blockquote.quote{margin:0;background:#fff;border-radius:20px;padding:24px 28px;f
 .now .me{flex-direction:column;gap:14px;padding:0}
 .now .me img{width:150px;height:150px}
 .now .sub{font-size:15px;line-height:1.5}
+.now .sub{margin-top:10px}
+.now .sub b{color:#3f3d38;font-weight:600}
+.now{flex:0 1 350px}
+@media (max-width:760px){.now{flex:1 1 100%}}
